@@ -1,125 +1,52 @@
-# Muhammad Bin Qasim — Web Developer Portfolio
+# Muhammad — Web Developer & Selected Work
 
-My personal developer portfolio showcasing a selection of projects, technical skills, and the digital experiences I build.
+Muhammad’s independent web development portfolio features responsive websites, storefronts, and interactive applications. ZIPSTERS opens the gallery with desktop and mobile captures of the live Henleys campaign.
 
-I specialize in creating **modern, responsive websites, custom interfaces, e-commerce storefronts, and web applications** with an emphasis on thoughtful design, smooth interactions, and practical functionality.
+[Live portfolio](https://pobgare.github.io/portfolio/)
 
-### [View Live Portfolio](https://pobgare.github.io/portfolio/)
+## Local preview
 
----
+Open `index.html` directly or run a static server from this directory. For example, `python -m http.server 8000 --bind 127.0.0.1` serves the portfolio at `http://127.0.0.1:8000/`. The site uses plain HTML, CSS, and JavaScript. Its fonts and images are hosted alongside the page.
 
-## Featured Projects
+## Selected work
 
-### 01. ZIPSTERS — Custom Fashion E-commerce
+| Project | Context | Preview | Source |
+| --- | --- | --- | --- |
+| ZIPSTERS | Menswear storefront demo | [Live website](https://zipsters-demo.vercel.app/) | [GitHub](https://github.com/PobGare/zipsters) |
+| IRONFORGE | Fitness and performance concept | [Live website](https://pobgare.github.io/ironforge/) | [GitHub](https://github.com/PobGare/ironforge) |
+| LUMÉA | Beauty studio concept | [Live website](https://pobgare.github.io/lumea/) | [GitHub](https://github.com/PobGare/lumea) |
+| NEXORA | Interactive shopping concept | [Live website](https://pobgare.github.io/nexora/) | [GitHub](https://github.com/PobGare/nexora) |
+| ShawtySlayz | Fashion storefront concept | [Live website](https://shawtyslayz.vercel.app/) | [GitHub](https://github.com/PobGare/shawtyslayz) |
+| TechNova | Technology institute concept | [Live website](https://pobgare.github.io/technova/) | [GitHub](https://github.com/PobGare/technova) |
 
-A custom storefront experience developed for a fashion brand, featuring a premium visual direction, responsive layouts, product collections, and interactive shopping experiences.
+## Editing the portfolio
 
-**Highlights:** Custom Shopify theme development, product galleries, responsive navigation, collection filtering, and shopping cart interactions.
+- `index.html` contains the introduction, navigation, skills, contact layout, and sharing metadata.
+- `portfolio-data.js` holds the project records, contact details, and social destinations.
+- `script.js` renders cards and their native project dialogs, selects active navigation, and builds inquiry links.
+- `style.css` defines typography, color, spacing, mobile layouts, and project compositions.
+- `assets/projects/` contains responsive WebP previews, the current mobile screenshot, and the social sharing image. `assets/fonts/` contains the self-hosted DM Sans and Instrument Serif fonts with their licenses.
 
-**Technologies:** Shopify Liquid, HTML, CSS, JavaScript
+### Updating client feedback
 
-[Live Demo](https://zipsters-demo.vercel.app/) · [GitHub Repository](https://github.com/PobGare/zipsters)
+Edit each review’s `quote`, `name`, and optional `business` in the `testimonials` array in `portfolio-data.js`. Names and quotes support Unicode, including Urdu. Fictional entries use `sample: true` and appear only in local development. After confirming the reviewer’s identity, attribution, and quote, set `sample: false` and `verified: true` on the genuine entry. Published hosts show only verified, named reviews. The section stays hidden when none qualify.
 
-*The live demo is a portfolio preview of the custom storefront design.*
+### Adding a full-stack project
 
-### 02. ShawtySlayz — Fashion E-commerce
+When MEHRÉ Atelier is ready, add its actual screenshots under `assets/projects/` and append one object to `PORTFOLIO_DATA.projects`. Array order controls the gallery. A lone card expands to fill the final desktop row. Setting `featured: true` gives an entry its own spread.
 
-A modern fashion shopping experience built with a React-based framework, combining product presentation with a clean, interactive interface.
+| Field | Content |
+| --- | --- |
+| `name` | Required display name |
+| `category`, `type`, `year` | Category, project context, and year as strings |
+| `description`, `summary` | A one-line gallery caption and an optional longer overview |
+| `featured`, `tone` | Optional feature flag and image mat color. Available tones are sand, charcoal, rose, olive, clay, and slate |
+| `screenshots` | Object with optional `desktop`, `mobile`, and `dashboard` arrays. Each image has `src` and descriptive `alt`. Supply `width`, `height`, and a width-based `srcset` when available |
+| `technologies` | Object with optional `frontend`, `backend`, and `database` arrays |
+| `authentication`, `api`, `admin` | Strings or arrays describing implemented functionality |
+| `highlights` | Three to five verified features, when available |
+| `liveUrl`, `githubUrl` | Full public demo and source URLs, when available |
 
-**Highlights:** Responsive product listings, interactive shopping features, reusable components, and modern front-end architecture.
+The first desktop image serves as the cover. The gallery falls back to a mobile or dashboard image when necessary. A featured entry can pair its desktop cover with its first mobile capture. The dialog shows all supplied screenshots and technology groups. Omit fields that do not apply.
 
-**Technologies:** Next.js, React, TypeScript, Tailwind CSS
-
-[Live Website](https://shawtyslayz.vercel.app/) · [GitHub Repository](https://github.com/PobGare/shawtyslayz)
-
-### 03. LUMÉA — Luxury Beauty Studio
-
-An elegant beauty studio website designed around refined typography, strong imagery, and a premium brand presentation.
-
-**Highlights:** Responsive layouts, engaging hero section, polished visual design, and intuitive navigation.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[Live Website](https://pobgare.github.io/lumea/) · [GitHub Repository](https://github.com/PobGare/lumea)
-
-### 04. IRONFORGE — Fitness & Performance
-
-A bold fitness website featuring custom interactions and immersive visual effects.
-
-**Highlights:** Interactive elements, Canvas and WebGL effects, responsive design, and performance-focused presentation.
-
-**Technologies:** HTML, CSS, JavaScript, Canvas API, WebGL
-
-[Live Website](https://pobgare.github.io/ironforge/) · [GitHub Repository](https://github.com/PobGare/ironforge)
-
-### 05. NEXORA — Interactive E-commerce Storefront
-
-An interactive shopping demo built to demonstrate product discovery, filtering, and cart functionality.
-
-**Highlights:** Product search, category filters, sorting, product details, shopping cart, and simulated checkout.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[Live Demo](https://pobgare.github.io/nexora/) · [GitHub Repository](https://github.com/PobGare/nexora)
-
-*Checkout is a demonstration feature and does not process real payments.*
-
-### 06. TechNova — Technology Education
-
-A modern technology institute website designed to present programs, educational information, and interactive features through an organized interface.
-
-**Highlights:** Interactive curriculum sections, scheduling features, responsive layouts, and clear navigation.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[Live Website](https://pobgare.github.io/technova/) · [GitHub Repository](https://github.com/PobGare/technova)
-
----
-
-## Portfolio Features
-
-- Modern, responsive layouts for desktop, tablet, and mobile
-- Project showcases with live demonstrations and source-code links
-- Clean typography, thoughtful spacing, and interactive elements
-- Information about my skills, services, and development experience
-- Direct ways to connect and discuss potential projects
-
-## Technologies & Skills
-
-**Front-end Development**
-- HTML5, CSS3, JavaScript
-- React, Next.js, TypeScript
-- Tailwind CSS
-- Responsive Design
-
-**E-commerce Development**
-- Shopify Theme Customization
-- Shopify Liquid
-- Interactive Storefront Development
-
-**Additional Experience**
-- Supabase and PostgreSQL
-- Canvas API and WebGL
-- Git and GitHub
-
-## About Me
-
-I'm **Muhammad Bin Qasim**, a web developer focused on turning ideas into functional, visually engaging digital experiences.
-
-I enjoy working on everything from professional business websites and landing pages to custom e-commerce storefronts and interactive web applications.
-
-My approach combines **design, development, and attention to detail** to create experiences that look polished, work smoothly across devices, and support real business needs.
-
-I'm continually improving my skills, exploring new technologies, and building projects that challenge me to become a better developer.
-
-## Let's Connect
-
-I'm open to freelance projects, collaborations, internships, and web development opportunities.
-
-**[Portfolio](https://pobgare.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/muhammad-bin-qasim-dev/)** · **[Upwork](https://www.upwork.com/freelancers/~01d4fed98b3719bd6e?mp_source=share)** · **[Fiverr](https://www.fiverr.com/pobgarre)** · **[GitHub](https://github.com/PobGare)**
-
-*Building better digital experiences, one project at a time.*
-
----
-
-© 2026 Muhammad Bin Qasim
+The layout adapts to the project list automatically. Adding a project requires edits to the data and image assets only.
